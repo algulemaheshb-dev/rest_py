@@ -1,0 +1,1 @@
+C:\Users\Admin\Downloads\k8nLearing\flaskDeployemt
